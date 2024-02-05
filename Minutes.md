@@ -1,2 +1,3 @@
 # Meetings:
 * [29/01/2024](https://github.com/Arquisoft/wiq_en1b/wiki/First-meeting)
+* [05/02/2024](https://github.com/Arquisoft/wiq_en1b/wiki/05-02-2024)
