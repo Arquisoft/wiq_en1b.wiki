@@ -21,7 +21,7 @@ Technologies chosen at this stage:
 * Frontend: React and SCSS technology
 * Backend: Java and Spring
 * Question generation through Java's Library WDTK
-* Server deployment with Azure or AWS as a section option
+* Server deployment with Azure or AWS as a second option
 
 Teams (of 2 people):
 * Frontend team: Laura and Lucía
