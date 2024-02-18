@@ -16,3 +16,4 @@
 # Decisions taken
 * Create a new branch called Documentation-General to merge all the different branches that were for each topic.
 * Define conflicting documentation points to work around them.
+* Every point of documentation was revised.
