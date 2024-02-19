@@ -36,6 +36,7 @@ All the changes must be commented in each issue.
 * Jorge, Erdem and Daniel will work in the model part
 * Mario will go with SpringBoot and Jorge will review it
 * Laura and Lucía will go with React and all the front-end part
+* Create a rule that forces us to create a pull request when trying to merge to master, it forces you have the approval of another member.
 
 For 26/02/2024...
 * Design the JSON for communicating the question generator -> Jorge, Mario will model it, and Lucía will review it
