@@ -43,6 +43,10 @@ For 26/02/2024...
 * Design of the facade between the backend controllers and the model -> Daniel, Jorge and Erdem will done it, Mario will review it 
 * Prototypes of the user interfaces and the web, maybe a WireFrame -> Lucía and Laura will do it, and all team will review it on Monday
 
+Prototype:
+Welcome page that lets the user login or register, then a play button in another view, generate the proper game in the backend, show it to the user
+(recommendable to improve the register thing, increase data to enter, "I forgot the password" thing so send an email...)
+
 
 
 
