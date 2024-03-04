@@ -5,3 +5,4 @@
 * [17/02/2024](https://github.com/Arquisoft/wiq_en1b/wiki/Fourth-Meeting)
 * [19/02/2024](https://github.com/Arquisoft/wiq_en1b/wiki/Fifth-Meeting)
 * [26/02/2024](https://github.com/Arquisoft/wiq_en1b/wiki/Sixth-Minute)
+* [04/03/2024](https://github.com/Arquisoft/wiq_en1b/wiki/Seventh-Meeting)
