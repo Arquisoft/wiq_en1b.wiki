@@ -9,13 +9,15 @@
 * Ahmet Erdem Yabaci
 * Daniel Sinne Argüelles
 
-# Things disccused in the meeting
+# Things disccused and performed in the meeting
 * Explanied the problems with the internationalization
     * The Question Generation had a relative path for the internationalization, which unfortunately did not work when deploying the application.
 * Discussed and merged the last pull request (#[51](https://github.com/Arquisoft/wiq_en1b/pull/51))
 * Showcase the functionality of the frontend so that all team members could experience it. This includes:
     * How the internationalization worked
     * An example execution to show the application.
+* Mario explained his decision of making the pulls into master and stated that he would take full resposability of any problems taht may arise regarding that.
+* Deleted the unecessary branches.
 
 # Things to do
 * Make sure every branch is up to date in master
