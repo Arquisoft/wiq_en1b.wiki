@@ -16,7 +16,7 @@
 * Showcase the functionality of the frontend so that all team members could experience it. This includes:
     * How the internationalization worked
     * An example execution to show the application.
-* Mario explained his decision of making the pulls into master and stated that he would take full resposability of any problems taht may arise regarding that.
+* Mario explained his decision of making the commits and pushes directly into master and stated that he would take full resposability of any problems taht may arise regarding that.
 * Deleted the unecessary branches.
 
 # Things to do
