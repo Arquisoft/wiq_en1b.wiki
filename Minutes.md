@@ -9,5 +9,5 @@
 * [26/02/2024](https://github.com/Arquisoft/wiq_en1b/wiki/Sixth-Minute)
 * [04/03/2024](https://github.com/Arquisoft/wiq_en1b/wiki/Seventh-Meeting)
 * [09/03/2024](https://github.com/Arquisoft/wiq_en1b/wiki/Eighth-Meeting)
-## Prototype V0.2 🚲
+## Prototype V1.0 🚲
 * [11/03/2024](https://github.com/Arquisoft/wiq_en1b/wiki/Ninth%E2%80%90Meeting )
