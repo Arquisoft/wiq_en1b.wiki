@@ -23,7 +23,6 @@
 * Don't forget about documentation
 * Communicating about the code changes for the documentation to be changed
 * Modify README to explain the deployment
-* 
 
 # Decisions taken
 * Change of architecture with voting done -> discussion
