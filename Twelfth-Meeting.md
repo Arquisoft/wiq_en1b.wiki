@@ -9,8 +9,6 @@
 * Ahmet Erdem Yabaci
 * Daniel Sinne Argüelles
 
-# What is done?
-
 # Assignments
 * Merging of branches. Mario and Lucía.
 * Testing frontend. Laura and Lucía.
