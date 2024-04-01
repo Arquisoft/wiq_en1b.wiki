@@ -13,6 +13,7 @@
 * Lucía: Answers that are correct are shown in green while the ones that are incorrect are shown in red 
 * Laura: New look and feel and menu for the whole application
 * Daniel: Questions are added in bulk (still have the option to go one by one)
+* Ahmet: Distractors are created.
 
 # Assignments
 * Mario: documentation update, historical data implementation
