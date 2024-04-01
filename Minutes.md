@@ -18,5 +18,6 @@ A disclosure of all the meetings that the team has carried out, including all th
 ### Meetings in class
 * [11/03/2024](https://github.com/Arquisoft/wiq_en1b/wiki/Ninth%E2%80%90Meeting )
 * [18/03/2024](https://github.com/Arquisoft/wiq_en1b/wiki/Tenth%E2%80%90Meeting)
+* [18/03/2024](https://github.com/Arquisoft/wiq_en1b/wiki/Twelfth-Meeting)
 ### Extra meetings
 * [25/03/2024](https://github.com/Arquisoft/wiq_en1b/wiki/Eleventh-Meeting)
