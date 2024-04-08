@@ -21,6 +21,8 @@
 * Add email to users (Mario)
 * Paramethrised number of questions and types (Mario and Lucia)
 * Batches of questions every x time (Jorge)
+* Implement logout (Mario)
+* Apply restriction access policy (Mario)
 
 # Things to be done
 * Make an issue whenever a bug is found
@@ -28,3 +30,4 @@
 * Better authentication and user
     * Maybe use Google authentication
 * Better managment of errors across the application
+* Look into HTTPS
