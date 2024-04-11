@@ -23,4 +23,4 @@ A disclosure of all the meetings that the team has carried out, including all th
 * [25/03/2024](https://github.com/Arquisoft/wiq_en1b/wiki/Eleventh-Meeting)
 ## Protorype V2.0
 ### Meetings is class
-* [https://github.com/Arquisoft/wiq_en1b/wiki/Thirteenth-meeting](08/04/2024)
+* [08/04/2024](https://github.com/Arquisoft/wiq_en1b/wiki/Thirteenth-meeting)
