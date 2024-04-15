@@ -20,6 +20,14 @@
 * Testing
 > * Load testing (Daniel, Ahmet and Jorge)
 > * e2e testing (Laura, Lucía and Mario)
+> > * home (only improve it)
+> > * navbar (language, goback, instructions)
+> > * register 
+> > * login
+> > * menu
+> > * questions (load, disclose, finish, present record, goback, playagain)
+> > * historical (there is not, one appears, it can be opened, it can be closed)
+> > * ranking (top 10, user, points)
 * Maybe use Google authentication (Mario)
 * Look into HTTPS (Mario)
 * Adding forget password functionality (Mario)
@@ -37,11 +45,3 @@
 
 
 
-home
-navbar (language, goback, instructions)
-register 
-login
-menu
-questions (cargar, revelarse, acabar, presentar record, goback, playagain)
-historical (no hay, que aparece uno, que se puede abrir, se puede cerrar)
-ranking (top 10, usuario, puntos)
