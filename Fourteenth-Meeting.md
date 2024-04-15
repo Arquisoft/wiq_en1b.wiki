@@ -34,3 +34,14 @@
 * Make an issue whenever a bug is found
 * Better authentication and user
 * Better managment of errors across the application
+
+
+
+home
+navbar (language, goback, instructions)
+register 
+login
+menu
+questions (cargar, revelarse, acabar, presentar record, goback, playagain)
+historical (no hay, que aparece uno, que se puede abrir, se puede cerrar)
+ranking (top 10, usuario, puntos)
