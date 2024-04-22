@@ -25,3 +25,4 @@ A disclosure of all the meetings that the team has carried out, including all th
 ### Meetings in class 
 * [08/04/2024](https://github.com/Arquisoft/wiq_en1b/wiki/Thirteenth-meeting)
 * [15/04/2024](https://github.com/Arquisoft/wiq_en1b/wiki/Fourteenth-Meeting)
+* [22/04/2024](https://github.com/Arquisoft/wiq_en1b/wiki/Fifteenth-meeting)
