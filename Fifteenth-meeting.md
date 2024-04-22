@@ -14,7 +14,7 @@
 * Finish load test case (Ahmet & Daniel) -> [related issue](https://github.com/Arquisoft/wiq_en1b/issues/104)
 * Revise the Question Generation to do the merge with master (Mario & Jorge)
 * Better ReadMe (Ahmet & Jorge)
-* Google authentication (Laura)
+* Google authentication (Laura) -> [related issue](https://github.com/Arquisoft/wiq_en1b/issues/117)
 * Forget password functionality (Mario)
 * Improve the wiki (Jorge)
 * Revise the documentation (everyone revise the points it has originally assigned)
@@ -22,4 +22,4 @@
 # Things to be done
 * HTTPS
 * Play as a Guest
-* Usability test
+* Usability tests -> [related issue](https://github.com/Arquisoft/wiq_en1b/issues/116)
